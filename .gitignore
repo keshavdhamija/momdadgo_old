@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# Streamlit cache
+.streamlit/
+
+# Other
+*.db
+*.sqlite
+*.tinydb
