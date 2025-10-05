@@ -1,8 +1,8 @@
 import streamlit as st
 
-st.set_page_config(page_title="momdadgo", page_icon="🧳", layout="centered")
+st.set_page_config(page_title="Travel Mate", page_icon="🧳", layout="centered")
 
-st.title("momdadgo - Helping Parents Travel Comfortably")
+st.title("Travel Mate - Helping Elders Travel Comfortably")
 
 st.write("Welcome! Choose an option below:")
 
